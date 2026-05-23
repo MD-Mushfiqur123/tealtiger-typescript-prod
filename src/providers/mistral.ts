@@ -12,8 +12,9 @@ export { TealCircuit } from '../core/circuit/TealCircuit';
 export { TealAudit } from '../core/audit/TealAudit';
 export { ContextManager } from '../core/context/ContextManager';
 
-// Mistral client (to be implemented)
-// export { TealMistral } from '../clients';
+// Mistral client
+export { TealMistral, MISTRAL_PRICING } from '../client/mistral';
+export type { TealMistralConfig } from '../client/mistral';
 
 // Types
 export type { TealClientConfig, RequestContext } from '../client';
